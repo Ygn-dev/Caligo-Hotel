@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 public class ZC_Nivel_2_Initiator : MonoBehaviour
 {
     [Header("La parte editable está en su Scriptable Object")]
-    
+
     [Space]
     [Header("No Editable")]
     public InputActionAsset inputActions;
@@ -23,9 +23,9 @@ public class ZC_Nivel_2_Initiator : MonoBehaviour
     {
         inputActions.Disable();
         nivelData = (Level_Data_Base)levelData;
-        if(cinemachineCamera == null) cinemachineCamera = FindAnyObjectByType<CinemachineCamera>();
+        if (cinemachineCamera == null) cinemachineCamera = FindAnyObjectByType<CinemachineCamera>();
         //este nivel usara el sistema de dialogos asi que se debe llamar
-        if(Dialogue_Manager.Instance == null) DevTools.SetupDialogueManager();
+        if (Dialogue_Manager.Instance == null) DevTools.SetupDialogueManager();
     }
 
     void Start()
@@ -36,8 +36,8 @@ public class ZC_Nivel_2_Initiator : MonoBehaviour
     private IEnumerator Initialize()
     {
         Vector2 spawnPoint;
-        
-        switch(Save_Manager.Instance.data.currentLevel)
+
+        switch (Save_Manager.Instance.data.currentLevel)
         {
             case "ZC_Nivel_1":
                 spawnPoint = nivelData.spawnPoints[0];
@@ -65,14 +65,15 @@ public class ZC_Nivel_2_Initiator : MonoBehaviour
 
         GameObject sistemaPausaPrefab = Resources.Load<GameObject>("Prefabs/UI/CanvasPausa");
         GameObject canvasInstanciado = MenuPausaSystem.InicializarSistemas(sistemaPausaPrefab);
-        
+
         //Musica
         Music_Manager.Instance.PlayMusic(MusicType.ZONA_CAMARAS);
 
         //Habilitar Input
         inputActions.FindActionMap("Gameplay").Enable();
 
-        if(Save_Manager.Instance.data.tieneLlaveN2 == true) {
+        if (Save_Manager.Instance.data.tieneLlaveN2 == true)
+        {
             puerta.SetActive(true);
             puertaBloqueada.SetActive(false);
             trigger.SetActive(false);
@@ -80,7 +81,12 @@ public class ZC_Nivel_2_Initiator : MonoBehaviour
 
         //Completar Fade de Carga
         yield return StartCoroutine(Game_Loader_Manager.Instance.CompleteLoadScene());
-        
+
         yield return null;
+    }
+    public void DescubrirPuertaBloqueada()
+    {
+        Save_Manager.Instance.data.descubrioPuertaBloqueadaZC2 = true;
+        Save_Manager.Instance.SaveData();
     }
 }

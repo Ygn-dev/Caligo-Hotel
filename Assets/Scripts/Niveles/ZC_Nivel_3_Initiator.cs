@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 public class ZC_Nivel_3_Initiator : MonoBehaviour
 {
     [Header("La parte editable está en su Scriptable Object")]
-    
+
     [Space]
     [Header("No Editable")]
     public InputActionAsset inputActions;
@@ -22,8 +22,8 @@ public class ZC_Nivel_3_Initiator : MonoBehaviour
     {
         inputActions.Disable();
         nivelData = (Level_Data_Base)levelData;
-        if(cinemachineCamera == null) cinemachineCamera = FindAnyObjectByType<CinemachineCamera>();
-        if(Dialogue_Manager.Instance == null) DevTools.SetupDialogueManager();
+        if (cinemachineCamera == null) cinemachineCamera = FindAnyObjectByType<CinemachineCamera>();
+        if (Dialogue_Manager.Instance == null) DevTools.SetupDialogueManager();
     }
 
     void Start()
@@ -39,7 +39,7 @@ public class ZC_Nivel_3_Initiator : MonoBehaviour
         //Spawn personaje y camara
         StartCoroutine(DevTools.SetupCharacter(character, nivelData.spawnPoints[0], newCharacter => { character = newCharacter; }));
         StartCoroutine(DevTools.SetupCamara(cinemachineCamera, levelData, character));
-        
+
         //Musica
         Music_Manager.Instance.PlayMusic(MusicType.ZONA_CAMARAS);
 
@@ -50,14 +50,15 @@ public class ZC_Nivel_3_Initiator : MonoBehaviour
         inputActions.FindActionMap("Gameplay").Enable();
         yield return null;
 
-        if(Save_Manager.Instance.data.tieneLlaveN2 == true) {
+        if (Save_Manager.Instance.data.tieneLlaveN2 == true)
+        {
             puerta.SetActive(true);
             puertaBloqueada.SetActive(false);
         }
 
         //Completar Fade de Carga
         yield return StartCoroutine(Game_Loader_Manager.Instance.CompleteLoadScene());
-        
+
         yield return null;
     }
 
@@ -65,5 +66,28 @@ public class ZC_Nivel_3_Initiator : MonoBehaviour
     {
         puerta.SetActive(true);
         puertaBloqueada.SetActive(false);
+    }
+    public void DialogoAgarrarLlave()
+    {
+
+        if (puerta.activeSelf == false)
+        {
+            Dialogue_Manager.Instance.StartDialogue("nivel3_llave", 8);
+            return;
+        }
+
+        if (puerta.activeSelf == true)
+        {
+            if (Save_Manager.Instance.data.descubrioPuertaBloqueadaZC2 == true)
+            {
+                Dialogue_Manager.Instance.StartDialogue("nivel3_llave_bucle_conocido", 8);
+                return;
+            }
+            else
+            {
+                Dialogue_Manager.Instance.StartDialogue("nivel3_llave_bucle_desconocido", 8);
+                return;
+            }
+        }
     }
 }

@@ -1,0 +1,18 @@
+{
+    "dialogueId": "nivel3_llave_bucle_desconocido",
+    "startNode": 0,
+    "nodes": [
+        {
+            "nodeId": 0,
+            "personaje": "Monologo",
+            "text": "Tengo la *LLAVE DE LA GALERÍA*",
+            "nextNodeId": 1
+        },
+        {
+            "nodeId": 1,
+            "personaje": "Monologo",
+            "text": "¿Donde estara ese lugar?.",
+            "nextNodeId": -1
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+	"dialogueId": "nivel3_llave_bucle_conocido",
+	"startNode": 0,
+	"nodes": [
+		{
+			"nodeId": 0,
+			"personaje": "Monologo",
+			"text": "Tengo la *LLAVE DE LA GALERÍA*",
+			"nextNodeId": 1
+		},
+		{
+			"nodeId": 1,
+			"personaje": "Monologo",
+			"text": "Creo que recuerdo haber pasado por una puerta bloqueada.",
+			"nextNodeId": -1
+		}
+	]
+}
