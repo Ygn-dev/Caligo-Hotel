@@ -10,8 +10,8 @@
         },
         {
             "nodeId": 1,
-            "personaje": "Monologo",
-            "text": "¿Donde estara ese lugar?.",
+            "personaje": "Monologo2",
+            "text": "¿Dónde está la puerta que abres?",
             "nextNodeId": -1
         }
     ]

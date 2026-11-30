@@ -10,8 +10,8 @@
 		},
 		{
 			"nodeId": 1,
-			"personaje": "Monologo",
-			"text": "Creo que recuerdo haber pasado por una puerta bloqueada.",
+			"personaje": "Monologo2",
+			"text": "Creo haber pasado\npor una puerta bloqueada.",
 			"nextNodeId": -1
 		}
 	]
