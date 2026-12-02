@@ -314,6 +314,17 @@
                 },
                 {
                     "name": "",
+                    "id": "db893eba-6529-4dc6-9506-8823ba81e6cd",
+                    "path": "<XInputController>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "Accept",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "8d2efce7-69cf-4167-a135-39eb2aa88d23",
                     "path": "<Keyboard>/w",
                     "interactions": "",
@@ -690,6 +701,17 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard",
+                    "action": "Accept",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fa422d6a-ed13-4f5d-95a6-82614b02da9d",
+                    "path": "<XInputController>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
                     "action": "Accept",
                     "isComposite": false,
                     "isPartOfComposite": false
