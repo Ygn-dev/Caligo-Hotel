@@ -5,20 +5,12 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class Telefono_Rueda_UI : MonoBehaviour
 {
-    [System.Serializable]
-    public class Contacto
-    {
-        public string numero;
-        public string dialogueID;
-        public float zoomCamara;
-    }
+    public Directorio_Telefonico directorio;
 
     public UIAnimatePanel panelUI;
     public TMP_Text textoMarcado;
     public RuedaTelefonoGiro ruedaTelefonoGiro;
     public InputActionAsset inputActions;
-    public List<Contacto> directorio;
-    public Contacto numeroEquivocado;
 
     private InputAction mover;
     private bool abierto;
@@ -71,8 +63,8 @@ public class Telefono_Rueda_UI : MonoBehaviour
         yield return new WaitUntil(() => !ruedaTelefonoGiro.girando);
         yield return new WaitForSeconds(0.5f);
 
-        Contacto contacto = directorio.Find(c => c.numero == textoMarcado.text);
-        if (contacto == null) contacto = numeroEquivocado;
+        var contacto = directorio.contactos.Find(c => c.numero == textoMarcado.text);
+        if (contacto == null) contacto = directorio.numeroEquivocado;
 
         CerrarUI();
 

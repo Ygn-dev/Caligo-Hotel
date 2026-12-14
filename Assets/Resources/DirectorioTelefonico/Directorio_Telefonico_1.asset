@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f27a9385d74b6d43893cfc5b0492279, type: 3}
+  m_Name: Directorio_Telefonico_1
+  m_EditorClassIdentifier: Assembly-CSharp::Directorio_Telefonico
+  contactos:
+  - numero: 123456
+    dialogueID: nivel4_telefono
+    zoomCamara: 8
+  - numero: 676767
+    dialogueID: numero_equivocado
+    zoomCamara: 8
+  numeroEquivocado:
+    numero: 
+    dialogueID: numero_equivocado
+    zoomCamara: 8
