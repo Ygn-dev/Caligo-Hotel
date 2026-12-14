@@ -1,0 +1,12 @@
+{
+    "dialogueId": "numero_equivocado",
+    "startNode": 0,
+    "nodes": [
+        {
+            "nodeId": 0,
+            "personaje": "Monologo",
+            "text": "...Solo se oye estática.",
+            "nextNodeId": -1
+        }
+    ]
+}

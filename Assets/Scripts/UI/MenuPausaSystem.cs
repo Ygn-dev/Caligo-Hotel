@@ -64,6 +64,8 @@ public class MenuPausaSystem : MonoBehaviour
         {
             Debug.LogWarning("VolumeProfile no está asignado en el Inspector. Se desactivará el efecto de desenfoque.");
         }
+        blackScreen.GetComponent<Image>().raycastTarget = false;
+        MenuPausa.GetComponentInParent<GraphicRaycaster>().enabled = false;
     }
     public static GameObject InicializarSistemas(GameObject prefabSistemas)
     {
@@ -136,6 +138,8 @@ public class MenuPausaSystem : MonoBehaviour
         ActionMapUI.Enable();
 
         Time.timeScale = 0;
+        blackScreen.GetComponent<Image>().raycastTarget = true;
+        MenuPausa.GetComponentInParent<GraphicRaycaster>().enabled = true;
         MenuPausa.transform.SetAsLastSibling();
 
         if (EventSystem.current != null)
@@ -154,6 +158,8 @@ public class MenuPausaSystem : MonoBehaviour
         ActionMapUI.Disable();
         yield return StartCoroutine(Animar(new Vector3(0f, 1500f, 0f), 10f, 0f, 1f, duracionAparicion));
         Time.timeScale = 1;
+        blackScreen.GetComponent<Image>().raycastTarget = false;
+        MenuPausa.GetComponentInParent<GraphicRaycaster>().enabled = false;
         ActionMapGameplay.Enable();
         yield return null;
     }
