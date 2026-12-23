@@ -4,6 +4,7 @@
 	"nodes": [
 		{
 			"nodeId": 0,
+<<<<<<< Updated upstream
 			"personaje": "Personaje",
 			"textosPorIdioma":
 		[
@@ -16,10 +17,15 @@
 				"texto": "Closed!" 
 			}
 		],
+=======
+			"personaje": "Monologo",
+			"text": "GALERÍA.",
+>>>>>>> Stashed changes
 			"nextNodeId": 1
 		},
 		{
 			"nodeId": 1,
+<<<<<<< Updated upstream
 			"personaje": "Monologo",
 			"textosPorIdioma":
 		[
@@ -32,10 +38,20 @@
 				"texto": "But for every DOOR,\nthere's a KEY." 
 			}
 		],
+=======
+			"personaje": "Personaje",
+			"text": "¡Cerrada!",
+>>>>>>> Stashed changes
 			"nextNodeId": 2
 		},
 		{
 			"nodeId": 2,
+			"personaje": "Monologo",
+			"text": "Pero si hay una PUERTA,\nhay una LLAVE.",
+			"nextNodeId": 3
+		},
+		{
+			"nodeId": 3,
 			"personaje": "Monologo2",
 			"textosPorIdioma":
 		[

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ZC_Nivel_4_Data
   m_EditorClassIdentifier: Assembly-CSharp::Level_Data_Base
   nivelName: Zona Camaras Nivel 4
-  camaraZoom: 8.5
+  camaraZoom: 9
   screenPositionComposer: {x: 0, y: 0}
   esDeadZone: 0
   deadZoneWidthHeight: {x: 0, y: 0}
