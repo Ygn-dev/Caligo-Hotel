@@ -4,18 +4,24 @@
 	"nodes": [
 		{
 			"nodeId": 0,
-			"personaje": "Personaje",
-			"text": "¡Cerrada!",
+			"personaje": "Monologo",
+			"text": "La puerta lee: GALERÍA.",
 			"nextNodeId": 1
 		},
 		{
 			"nodeId": 1,
-			"personaje": "Monologo",
-			"text": "Pero si hay una PUERTA,\nhay una LLAVE.",
+			"personaje": "Personaje",
+			"text": "¡Cerrada!",
 			"nextNodeId": 2
 		},
 		{
 			"nodeId": 2,
+			"personaje": "Monologo",
+			"text": "Pero si hay una PUERTA,\nhay una LLAVE.",
+			"nextNodeId": 3
+		},
+		{
+			"nodeId": 3,
 			"personaje": "Monologo2",
 			"text": "Aunque no veo ninguna\nen ESTA habitación.",
 			"nextNodeId": -1
