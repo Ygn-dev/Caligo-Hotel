@@ -30,7 +30,7 @@ EditorBuildSettings:
     path: Assets/Scenes/ZC_Nivel_5/ZC_Nivel_5.unity
     guid: 03dd996de912efc4fa8386eb1130de78
   - enabled: 1
-    path: Assets/Scenes/ZC_Nivel_6/ZC_Nivel_6.unity
+    path: Assets/Scenes/ZC_Nivel_7/ZC_Nivel_7.unity
     guid: 122c11fddf5ab1b4a982cd7e1d522b90
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
