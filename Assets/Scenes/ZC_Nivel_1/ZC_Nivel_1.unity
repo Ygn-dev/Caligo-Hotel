@@ -4564,8 +4564,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 36, y: 7.7206}
-  m_EdgeRadius: 0
+  m_Size: {x: 36, y: 7.25}
+  m_EdgeRadius: 0.25
 --- !u!61 &1566422208
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4610,7 +4610,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 36, y: 1.7999992}
+  m_Size: {x: 36, y: 2}
   m_EdgeRadius: 0
 --- !u!61 &1566422209
 BoxCollider2D:
@@ -4656,8 +4656,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.7999992, y: 26}
-  m_EdgeRadius: 0
+  m_Size: {x: 1.25, y: 26}
+  m_EdgeRadius: 0.25
 --- !u!61 &1566422210
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4702,8 +4702,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.8, y: 26}
-  m_EdgeRadius: 0
+  m_Size: {x: 1.25, y: 26}
+  m_EdgeRadius: 0.25
 --- !u!61 &1566422212
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4927,7 +4927,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 12.5, y: 1.9603004}
+  m_Offset: {x: 13, y: 2}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -4937,8 +4937,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5, y: 7.7206}
-  m_EdgeRadius: 0
+  m_Size: {x: 5, y: 7}
+  m_EdgeRadius: 0.25
 --- !u!4 &1578323242 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8122695665693546141, guid: c3f865ca684f38446908ec911187ac35, type: 3}
@@ -9030,7 +9030,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 7, y: 1}
+  m_Size: {x: 7, y: 1.25}
   m_EdgeRadius: 0.25
 --- !u!61 &1889319644
 BoxCollider2D:
@@ -9076,7 +9076,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.25, y: 1}
+  m_Size: {x: 1.5, y: 1.25}
   m_EdgeRadius: 0.25
 --- !u!61 &1889319645
 BoxCollider2D:
@@ -9122,7 +9122,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3.75, y: 3}
+  m_Size: {x: 3.75, y: 3.25}
   m_EdgeRadius: 0.25
 --- !u!61 &1889319646
 BoxCollider2D:
@@ -9168,8 +9168,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 9.5, y: 1.8}
-  m_EdgeRadius: 0
+  m_Size: {x: 9, y: 1.25}
+  m_EdgeRadius: 0.25
 --- !u!61 &1889319647
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9214,8 +9214,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.5, y: 1.8}
-  m_EdgeRadius: 0
+  m_Size: {x: 5, y: 1.25}
+  m_EdgeRadius: 0.25
 --- !u!61 &1889319648
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9260,7 +9260,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3.25, y: 8}
+  m_Size: {x: 3.25, y: 8.25}
   m_EdgeRadius: 0.25
 --- !u!1 &1902135583
 GameObject:
