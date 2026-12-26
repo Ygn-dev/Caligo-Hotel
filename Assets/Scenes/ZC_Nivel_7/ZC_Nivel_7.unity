@@ -155,7 +155,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 776360317}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: ZC_Nivel_6_Initiator, Assembly-CSharp
         m_MethodName: ReiniciarElBucle
         m_Mode: 1
@@ -3477,11 +3477,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 776360314}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b1572a5cdaa24408451f42016f8cdf, type: 3}
+  m_Script: {fileID: 11500000, guid: 8ca8bdcdfbb233c4f9ea079b3bcfdd93, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ZC_Nivel_6_Initiator
+  m_EditorClassIdentifier: Assembly-CSharp::ZC_Nivel_7_Initiator
   inputActions: {fileID: -944628639613478452, guid: e75c53da0f7f49f4aae3d0a6e4b3cca4, type: 3}
-  levelData: {fileID: 11400000, guid: 84e7903f639471c45938fc35f4f4bde8, type: 2}
+  levelData: {fileID: 11400000, guid: 18b2805ab40a4d64badc0048c423445f, type: 2}
   llave: {fileID: 1737082766}
 --- !u!1 &944095960
 GameObject:
@@ -7265,7 +7265,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 776360317}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: ZC_Nivel_6_Initiator, Assembly-CSharp
         m_MethodName: AccionFinalPlayer
         m_Mode: 1

@@ -2267,7 +2267,7 @@ GameObject:
   m_Component:
   - component: {fileID: 692814093}
   m_Layer: 0
-  m_Name: LEVEL 6
+  m_Name: LEVEL 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2588,7 +2588,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZC_Nivel_6_Initiator
   inputActions: {fileID: -944628639613478452, guid: e75c53da0f7f49f4aae3d0a6e4b3cca4, type: 3}
-  levelData: {fileID: 11400000, guid: 84e7903f639471c45938fc35f4f4bde8, type: 2}
+  levelData: {fileID: 11400000, guid: f1d4aad710fdf5a4d8f9312a38bdc53a, type: 2}
   llave: {fileID: 1737082766}
 --- !u!1 &970227876
 GameObject:
