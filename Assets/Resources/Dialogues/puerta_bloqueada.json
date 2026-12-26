@@ -5,7 +5,7 @@
 		{
 			"nodeId": 0,
 			"personaje": "Monologo",
-			"text": "La puerta lee: GALERÍA.",
+			"text": "El letrero dice GALERÍA.",
 			"nextNodeId": 1
 		},
 		{
