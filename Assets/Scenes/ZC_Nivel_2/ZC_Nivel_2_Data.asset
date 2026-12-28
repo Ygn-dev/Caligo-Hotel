@@ -20,6 +20,6 @@ MonoBehaviour:
   damping: 0.5
   slowingDistance: 5
   spawnPoints:
-  - {x: -12, y: -12}
-  - {x: 18, y: -11}
-  - {x: 5, y: 10}
+  - {x: -9, y: -12}
+  - {x: 17, y: -12}
+  - {x: 9, y: 14}

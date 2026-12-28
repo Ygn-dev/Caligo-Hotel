@@ -1,0 +1,24 @@
+{
+	"dialogueId": "entrada_sotano_ascensor_averiado",
+	"startNode": 0,
+	"nodes": [
+		{
+			"nodeId": 0,
+			"personaje": "Monologo",
+			"text": "Este elevador debe llegar a recepción...",
+			"nextNodeId": 1
+		},
+		{
+			"nodeId": 1,
+			"personaje": "Monologo2",
+		"text": "Si no estuviera averiado.",
+			"nextNodeId": 2
+		},
+		{
+			"nodeId": 2,
+			"personaje": "Monologo2",
+		"text": "Debe haber otra ruta",
+			"nextNodeId": -1
+		}
+	]
+}
